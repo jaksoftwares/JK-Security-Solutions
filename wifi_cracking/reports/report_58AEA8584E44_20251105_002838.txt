@@ -1,0 +1,11 @@
+JK DigitalSecurity Lab - Wi-Fi Injection Test
+Generated: 2025-11-05T00:28:38+03:00
+Target BSSID: 58:AE:A8:58:4E:44
+ESSID: NE_DO-118
+Channel: 9
+Monitor Interface: wlan0mon
+Result: FAILED
+
+--- Raw aireplay-ng output ---
+00:28:28  Waiting for beacon frame (BSSID: 58:AE:A8:58:4E:44) on channel 5
+00:28:38  No such BSSID available.

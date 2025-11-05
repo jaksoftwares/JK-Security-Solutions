@@ -1,0 +1,13 @@
+timestamp,bssid,essid,channel,injection_ok,logfile
+2025-11-05T00:27:38+03:00,CC:20:8C:48:3E:6C,Stankiyai,2,1,/home/dovepeak/CyberSecurity/wifi_cracking/inject_CC208C483E6C_1762291656.log
+2025-11-05T00:28:28+03:00,E2:37:BF:0E:A3:27,DIRECT-Le-BRAVIA,2,1,/home/dovepeak/CyberSecurity/wifi_cracking/inject_E237BF0EA327_1762291705.log
+2025-11-05T00:28:28+03:00,CC:20:8C:48:3E:6C,Stankiyai,2,1,/home/dovepeak/CyberSecurity/wifi_cracking/inject_CC208C483E6C_1762291705.log
+2025-11-05T00:28:28+03:00,B8:3A:08:77:69:10,Stankiyai,6,0,/home/dovepeak/CyberSecurity/wifi_cracking/inject_B83A08776910_1762291705.log
+2025-11-05T00:28:35+03:00,58:AE:A8:61:B5:58,THULANI SHAWN,5,1,/home/dovepeak/CyberSecurity/wifi_cracking/inject_58AEA861B558_1762291708.log
+2025-11-05T00:28:35+03:00,E0:CC:7A:19:05:68,NE_DO-Hse 1,1,0,/home/dovepeak/CyberSecurity/wifi_cracking/inject_E0CC7A190568_1762291705.log
+2025-11-05T00:28:38+03:00,58:AE:A8:58:4E:44,NE_DO-118,9,0,/home/dovepeak/CyberSecurity/wifi_cracking/inject_58AEA8584E44_1762291708.log
+2025-11-05T00:28:39+03:00,C8:B6:D3:CA:06:24,,11,0,/home/dovepeak/CyberSecurity/wifi_cracking/inject_C8B6D3CA0624_1762291709.log
+2025-11-05T00:28:44+03:00,F4:1E:57:44:65:E1,poaeGLvHV,1,1,/home/dovepeak/CyberSecurity/wifi_cracking/inject_F41E574465E1_1762291715.log
+2025-11-05T00:28:46+03:00,58:AE:A8:57:5D:8C,Ace home 5G,11,0,/home/dovepeak/CyberSecurity/wifi_cracking/inject_58AEA8575D8C_1762291715.log
+2025-11-05T00:28:48+03:00,F6:1E:57:44:65:E1,poa_street,1,0,/home/dovepeak/CyberSecurity/wifi_cracking/inject_F61E574465E1_1762291718.log
+2025-11-05T00:28:49+03:00,54:B2:03:02:E5:96,FMK Residence,1,0,/home/dovepeak/CyberSecurity/wifi_cracking/inject_54B20302E596_1762291719.log

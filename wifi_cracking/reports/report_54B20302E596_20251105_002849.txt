@@ -1,0 +1,11 @@
+JK DigitalSecurity Lab - Wi-Fi Injection Test
+Generated: 2025-11-05T00:28:49+03:00
+Target BSSID: 54:B2:03:02:E5:96
+ESSID: FMK Residence
+Channel: 1
+Monitor Interface: wlan0mon
+Result: FAILED
+
+--- Raw aireplay-ng output ---
+00:28:39  Waiting for beacon frame (BSSID: 54:B2:03:02:E5:96) on channel 1
+00:28:49  No such BSSID available.

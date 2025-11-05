@@ -1,0 +1,6 @@
+
+BSSID, First time seen, Last time seen, channel, Speed, Privacy, Cipher, Authentication, Power, # beacons, # IV, LAN IP, ID-length, ESSID, Key
+E0:CC:7A:19:05:68, 2025-11-05 14:44:07, 2025-11-05 14:44:11,  1, 324, WPA2, CCMP, PSK, -68,       41,        0,   0.  0.  0.  0,  11, NE_DO-Hse 1, 
+
+Station MAC, First time seen, Last time seen, Power, # packets, BSSID, Probed ESSIDs
+

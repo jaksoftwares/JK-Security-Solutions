@@ -1,0 +1,11 @@
+JK DigitalSecurity Lab - Wi-Fi Injection Test
+Generated: 2025-11-05T00:28:46+03:00
+Target BSSID: 58:AE:A8:57:5D:8C
+ESSID: Ace home 5G
+Channel: 11
+Monitor Interface: wlan0mon
+Result: FAILED
+
+--- Raw aireplay-ng output ---
+00:28:36  Waiting for beacon frame (BSSID: 58:AE:A8:57:5D:8C) on channel 1
+00:28:46  No such BSSID available.

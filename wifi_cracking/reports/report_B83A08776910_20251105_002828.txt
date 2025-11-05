@@ -1,0 +1,11 @@
+JK DigitalSecurity Lab - Wi-Fi Injection Test
+Generated: 2025-11-05T00:28:28+03:00
+Target BSSID: B8:3A:08:77:69:10
+ESSID: Stankiyai
+Channel: 6
+Monitor Interface: wlan0mon
+Result: FAILED
+
+--- Raw aireplay-ng output ---
+00:28:25  Waiting for beacon frame (BSSID: B8:3A:08:77:69:10) on channel 2
+00:28:28  wlan0mon is on channel 2, but the AP uses channel 6

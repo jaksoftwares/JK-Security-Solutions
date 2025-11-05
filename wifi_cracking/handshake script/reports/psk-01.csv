@@ -1,0 +1,11 @@
+
+BSSID, First time seen, Last time seen, channel, Speed, Privacy, Cipher, Authentication, Power, # beacons, # IV, LAN IP, ID-length, ESSID, Key
+58:AE:A8:58:4E:44, 2025-11-05 13:11:09, 2025-11-05 13:11:26,  9, 360, WPA2, CCMP, PSK, -47,      159,     2775,   0.  0.  0.  0,   9, NE_DO-118, 
+
+Station MAC, First time seen, Last time seen, Power, # packets, BSSID, Probed ESSIDs
+74:E2:0C:92:2D:F7, 2025-11-05 13:11:09, 2025-11-05 13:11:26, -57,     1331, 58:AE:A8:58:4E:44,
+A8:47:4A:54:42:4F, 2025-11-05 13:11:09, 2025-11-05 13:11:25, -77,       17, 58:AE:A8:58:4E:44,
+3A:7D:B5:15:63:19, 2025-11-05 13:11:09, 2025-11-05 13:11:10, -83,       65, 58:AE:A8:58:4E:44,
+DC:90:88:77:12:B5, 2025-11-05 13:11:09, 2025-11-05 13:11:18, -43,      909, 58:AE:A8:58:4E:44,NE_DO-118
+B6:B5:F8:99:C4:17, 2025-11-05 13:11:09, 2025-11-05 13:11:26, -78,      522, 58:AE:A8:58:4E:44,
+
